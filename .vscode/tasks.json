@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "main", "type": "shell", "command": "python main.py", "problemMatcher": []},
+    {"label": "checks", "type": "shell", "command": "python checks.py", "problemMatcher": []},
+    {
+      "label": "lab10",
+      "dependsOrder": "sequence",
+      "dependsOn": ["main", "checks"],
+      "runOptions": {"runOn": "folderOpen"},
+      "problemMatcher": []
+    }
+  ]
+}
